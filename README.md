@@ -1,4 +1,4 @@
-  # LeetCode — DSA Journey
+# LeetCode — DSA Journey
 
 This repository contains the **LeetCode problems I solve while learning and practicing Data Structures and Algorithms (DSA)**.
 
@@ -30,6 +30,14 @@ This repository is a work in progress.
 More problems will be added as I continue learning and practicing.
 
 **One problem at a time.**
+
+## 📅 LeetCode Activity
+
+<p align="center">
+  <a href="https://leetcode.com/u/alabhya_19/">
+    <img src="https://leetcard.jacoblin.cool/alabhya_19?theme=dark&ext=heatmap" alt="LeetCode stats and submission heatmap for alabhya_19" />
+  </a>
+</p>
 
 ---
 
