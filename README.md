@@ -46,3 +46,15 @@ More problems will be added as I continue learning and practicing.
 **LeetCode:** [alabhya_19](https://leetcode.com/u/alabhya_19/)
 
 **GitHub:** [alabhyachoubey19](https://github.com/alabhyachoubey19/)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+|  |
+| ------- |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/alabhyachoubey19/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+## Binary Search
+|  |
+| ------- |
+| [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/alabhyachoubey19/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+<!---LeetCode Topics End-->
