@@ -38,15 +38,3 @@ More problems will be added as I continue learning and practicing.
 **LeetCode:** [alabhya_19](https://leetcode.com/u/alabhya_19/)
 
 **GitHub:** [alabhyachoubey19](https://github.com/alabhyachoubey19/)
-
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-|  |
-| ------- |
-| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/alabhyachoubey19/LeetCode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
-## Binary Search
-|  |
-| ------- |
-| [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/alabhyachoubey19/LeetCode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
-<!---LeetCode Topics End-->
