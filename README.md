@@ -69,6 +69,7 @@ More problems will be added as I continue learning and practicing.
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/alabhyachoubey19/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [3498-reverse-degree-of-a-string](https://github.com/alabhyachoubey19/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 ## Simulation
 |  |
@@ -77,9 +78,14 @@ More problems will be added as I continue learning and practicing.
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/alabhyachoubey19/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/alabhyachoubey19/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/alabhyachoubey19/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Hash Table
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/alabhyachoubey19/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
