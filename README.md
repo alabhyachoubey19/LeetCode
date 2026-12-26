@@ -54,6 +54,7 @@ More problems will be added as I continue learning and practicing.
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/alabhyachoubey19/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/alabhyachoubey19/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/alabhyachoubey19/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1539-kth-missing-positive-number](https://github.com/alabhyachoubey19/LeetCode/tree/master/1539-kth-missing-positive-number) |
 ## Binary Search
 |  |
@@ -73,4 +74,12 @@ More problems will be added as I continue learning and practicing.
 |  |
 | ------- |
 | [3498-reverse-degree-of-a-string](https://github.com/alabhyachoubey19/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+## Sliding Window
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/alabhyachoubey19/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+## Prefix Sum
+|  |
+| ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/alabhyachoubey19/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 <!---LeetCode Topics End-->
