@@ -65,4 +65,12 @@ More problems will be added as I continue learning and practicing.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/alabhyachoubey19/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+## String
+|  |
+| ------- |
+| [3498-reverse-degree-of-a-string](https://github.com/alabhyachoubey19/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+## Simulation
+|  |
+| ------- |
+| [3498-reverse-degree-of-a-string](https://github.com/alabhyachoubey19/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 <!---LeetCode Topics End-->
