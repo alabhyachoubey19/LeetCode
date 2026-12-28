@@ -53,6 +53,7 @@ More problems will be added as I continue learning and practicing.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/alabhyachoubey19/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [1004-max-consecutive-ones-iii](https://github.com/alabhyachoubey19/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/alabhyachoubey19/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/alabhyachoubey19/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1539-kth-missing-positive-number](https://github.com/alabhyachoubey19/LeetCode/tree/master/1539-kth-missing-positive-number) |
@@ -60,6 +61,7 @@ More problems will be added as I continue learning and practicing.
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/alabhyachoubey19/LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [1004-max-consecutive-ones-iii](https://github.com/alabhyachoubey19/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/alabhyachoubey19/LeetCode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/alabhyachoubey19/LeetCode/tree/master/1539-kth-missing-positive-number) |
 ## Divide and Conquer
@@ -79,10 +81,12 @@ More problems will be added as I continue learning and practicing.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/alabhyachoubey19/LeetCode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1004-max-consecutive-ones-iii](https://github.com/alabhyachoubey19/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/alabhyachoubey19/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Prefix Sum
 |  |
 | ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/alabhyachoubey19/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/alabhyachoubey19/LeetCode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 ## Hash Table
 |  |
