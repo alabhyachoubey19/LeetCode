@@ -1,14 +1,18 @@
 class Solution {
 public:
     int numberOfSubstrings(string s) {
-        vector<int> lastSeen(3, -1);
-        int count = 0;
-        for (int i = 0; i < s.length(); i++) {
-            lastSeen [s[i] - 'a'] = i;
-            if (lastSeen[0] != -1 && lastSeen[1] != -1 && lastSeen[2] != -1) { 
-                count += (1 + min(lastSeen[0], min(lastSeen[1], lastSeen[2])));
+        int l = 0, r = 0;
+        int result = 0;
+        map<int, int> hashmap;
+        while (r < s.length()) {
+            hashmap[s[r] - 'a']++;
+            while (hashmap[0] > 0 && hashmap[1] > 0 && hashmap[2] > 0) {
+                result += s.length() - r;
+                hashmap[s[l] - 'a']--;
+                l++;
             }
+            r++;
         }
-        return count;
+        return result;
     }
 };
